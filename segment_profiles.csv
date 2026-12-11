@@ -1,0 +1,5 @@
+cluster,age,annual_income,total_orders,avg_order_value,recency_days,total_spend,online_share,discount_usage,customers,share_%,revenue_share_%,top_category,segment_name
+0,24.16,357554.49,13.64,913.98,26.82,12420.33,0.8,0.68,465,23.2,13.4,Clothing,Young Deal-Hunters
+1,37.81,1414263.04,28.2,2624.26,12.28,73938.87,0.65,0.27,400,20.0,68.7,Electronics,High-Value Loyalists
+2,34.5,1100222.57,3.21,1846.17,154.27,5867.35,0.6,0.19,327,16.4,4.5,Electronics,Dormant / At-Risk
+3,46.44,797625.08,5.98,1234.54,81.41,7166.66,0.37,0.31,808,40.4,13.4,Groceries,Steady Mid-Value
